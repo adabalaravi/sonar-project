@@ -1,0 +1,5 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+sonar-sample-java,com.example,App,49,0,0,0,14,0,2,0,2,0
+sonar-sample-java,com.example,Calculator,4,11,0,0,1,3,1,3,1,3
+sonar-sample-java,com.example,UserService,2,15,1,3,1,4,2,3,1,2
+sonar-sample-java,com.example,Utils,24,15,2,2,6,2,4,2,2,2

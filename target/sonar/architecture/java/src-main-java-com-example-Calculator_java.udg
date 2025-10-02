@@ -1,0 +1,127 @@
+
+1.0adabalaravi_sonar-projectJavaFrontend"1759398045886*java2.Bô
+.
+)src/main/java/com/example/Calculator.java2
+	
+type3
+	
+MAIN4
+
+
+module-key5
+
+adabalaravi_sonar-project6
+
+package8
+*
+%adabalaravi_sonar-project:com.example9
+
+com.example.Calculator11
+
+class12
+
+access13
+
+public14
+
+simple-name15
+
+
+Calculator16
+'
+!com.example.Calculator.lastResult18
+
+field19
+
+
+lastResult20
+%
+com.example.Calculator#add(II)I22
+
+method23
+	
+add24
+(
+"com.example.Calculator#divide(II)I26
+
+divide27
+*
+$com.example.Calculator#multiply(II)I29
+
+multiply30J#
+!
+1
+12
+
+3
+4
+
+5
+6Z
+
+7
+7982
+
+
+5
+6j–
+B
+17<
+171819 *
+1 (210:7B
+
+
+13
+14
+
+
+15
+20
+B
+21<
+212223 *
+1 (210:7B
+
+
+13
+14
+
+
+15
+24
+>
+108
+101112 *
+1 (:7B
+
+
+13
+14
+
+
+15
+16
+B
+25<
+252623 *
+1 (210:7B
+
+
+13
+14
+
+
+15
+27
+B
+28<
+282923 *
+1 (210:7B
+
+
+13
+14
+
+
+15
+30
