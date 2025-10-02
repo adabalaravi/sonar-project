@@ -1,0 +1,57 @@
+
+Dcom.example.UserService#login(Ljava/lang/String;Ljava/lang/String;)ZJ
+@D:/ravi/sonar-project/src/main/java/com/example/UserService.java ("4*!
+2
+ 
+("
+
+ 
+(
+""*Â
+3	% 	()T
+R
+	1 	(9
+%2java.lang.String"__id*(
+
+__unknown_file (
+
+admin123ÔÑ
+	% 	(:
+%3boolean",java.lang.String#equals(Ljava/lang/Object;)Z*6
+
+__unknown_file (
+
+passjava.lang.String*4
+
+__unknown_file (
+
+%2java.lang.String2equals(Ljava/lang/Object;)*
+2
+1*¿
+4	 	(Q
+O
+	 	( 
+%0java.lang.String"__id*%
+
+__unknown_file (	
+adminÔÑ
+	 	(!
+%1boolean",java.lang.String#equals(Ljava/lang/Object;)Z*6
+
+__unknown_file (
+
+userjava.lang.String*4
+
+__unknown_file (
+
+%0java.lang.String2equals(Ljava/lang/Object;)*
+3
+1*!
+1 ("
+ (
+"":$
+ (%
+userjava.lang.String:$
+& (1
+passjava.lang.StringB
+com.example.UserServiceHX

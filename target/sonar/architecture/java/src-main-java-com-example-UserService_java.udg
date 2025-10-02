@@ -1,0 +1,137 @@
+
+1.0adabalaravi_sonar-projectJavaFrontend"1759398047001*java2.B‰
+/
+*src/main/java/com/example/UserService.java2
+	
+type3
+	
+MAIN4
+
+
+module-key5
+
+adabalaravi_sonar-project6
+
+package8
+*
+%adabalaravi_sonar-project:com.example9
+
+com.example.UserService11
+
+class12
+
+access13
+
+public14
+
+simple-name15
+
+UserService16
+&
+ com.example.UserService.USERNAME18
+
+field19
+
+private20
+
+USERNAME21
+&
+ com.example.UserService.PASSWORD23
+
+PASSWORD24
+J
+Dcom.example.UserService#login(Ljava/lang/String;Ljava/lang/String;)Z26
+
+method27
+
+login28
+
+
+references29
++
+%com.example.UserService#alwaysTrue()Z31
+
+
+alwaysTrue32J#
+!
+1
+12
+
+3
+4
+
+5
+6Z
+
+7
+7982
+
+
+5
+6j–
+B
+22<
+222319 *
+1 (210:7B
+
+
+13
+20
+
+
+15
+24
+>
+108
+101112 *
+1 (:7B
+
+
+13
+14
+
+
+15
+16
+B
+17<
+171819 *
+1 (210:7B
+
+
+13
+20
+
+
+15
+21
+B
+30<
+303127 *
+1 (210:7B
+
+
+13
+14
+
+
+15
+32
+B
+25<
+252627 *
+1 (210:7B
+
+
+13
+14
+
+
+15
+28r6
+
+251729*
+1	 	(!
+
+252229*
+1	2 	(:
